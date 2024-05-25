@@ -1,4 +1,4 @@
-# Deployment
+# Set up
 1. Create a new bot on Discord Developer Portal
 2. Configure credentials: 
     - Bot token:
